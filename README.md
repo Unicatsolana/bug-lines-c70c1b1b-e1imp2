@@ -7,4 +7,4 @@
 Writes one self-incriminating bug-report subject line to
 `/output/entry.txt`. Run: `python3 main.py`
 
-Bounty: https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b
+Entry for the [make.fun bounty](https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b).
